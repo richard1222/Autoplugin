@@ -87,3 +87,5 @@ NanospeedGamer(thank you big friend)
 - taiwan-no1 for translation in Traditional Chinese
 - AlbertonRD/Schn1ek3 for translation in German
 - theheroGAC for translation in Italian
+
+Contributors: Saber (Muse) — contributor
